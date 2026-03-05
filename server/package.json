@@ -1,0 +1,20 @@
+{
+  "name": "calm-server",
+  "version": "1.0.0",
+  "description": "Calm app server with Pinecone",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "quicktest": "node scripts/quicktest.js",
+    "create-index": "bash scripts/create-index.sh",
+    "test:supabase": "node scripts/test-supabase.js",
+    "test:signup": "node scripts/test-signup.js"
+  },
+  "dependencies": {
+    "@pinecone-database/pinecone": "^6.1.2",
+    "@supabase/supabase-js": "^2.45.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1"
+  }
+}
